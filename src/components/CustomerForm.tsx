@@ -121,7 +121,7 @@ const CustomerForm: React.FC = () => {
             <Label htmlFor="phone">Phone Number</Label>
             <Input 
               id="phone" 
-              placeholder="+1 (234) 567-890" 
+              placeholder="+234 707 042 1421" 
               className="bg-slate-800 border-slate-700 text-white"
               value={formData.phone}
               onChange={e => setFormData({...formData, phone: e.target.value})}
